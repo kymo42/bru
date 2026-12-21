@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 07:13 UTC",
+  "last_updated": "2026-12-21 07:59 UTC",
   "overall_stress_level": 8,
   "stress_breakdown": {
     "insolvency": {
@@ -15,7 +15,7 @@
     "credit": {
       "label": "Consumer Credit (RBA)",
       "score": 100,
-      "detail": "12mo: +10.5B"
+      "detail": "12mo: +12.9B"
     },
     "pokie": {
       "label": "Poker Machine Losses",
@@ -24,10 +24,6 @@
     }
   },
   "rba_personal_credit": [
-    [
-      "30/11/2023",
-      144.8
-    ],
     [
       "31/12/2023",
       144.0
@@ -102,11 +98,11 @@
     ],
     [
       "30/06/2025",
-      157.5
+      157.6
     ],
     [
       "31/07/2025",
-      156.6
+      156.7
     ],
     [
       "31/08/2025",
@@ -122,11 +118,11 @@
     ],
     [
       "30/11/2025",
-      159.5
+      159.6
     ],
     [
       "31/12/2025",
-      159.8
+      159.9
     ],
     [
       "31/01/2026",
@@ -167,11 +163,15 @@
     [
       "31/10/2026",
       169.4
+    ],
+    [
+      "30/11/2026",
+      172.5
     ]
   ],
-  "rba_12mo_change": 10.5,
-  "ccv_price": 0.245,
-  "ccp_price": 15.55,
+  "rba_12mo_change": 12.9,
+  "ccv_price": 0.25,
+  "ccp_price": 15.78,
   "pokie_static": {
     "nsw_annual_net_loss": "~$4.5B+",
     "vic_annual_net_loss": "~$3.2B+",
@@ -191,7 +191,7 @@
     "trend": "rising",
     "source": "https://www.afsa.gov.au/about-us/statistics-and-insights",
     "note": "Part IX Debt Agreements leading growth in FY2024.",
-    "last_checked": "2026-12-20"
+    "last_checked": "2026-12-21"
   },
   "stress_levels": [
     {
